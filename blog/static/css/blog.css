@@ -1,0 +1,43 @@
+h1 a, h2 a {
+    color: #C25100; 
+    font-family: 'Lobster', cursive;
+}
+
+body {
+    padding-left: 15px;
+    background-color: #fafafa;
+}
+
+.post {
+    margin-bottom: 70px;
+    border-bottom: 1px solid #eee;
+}
+
+/* 文章卡片樣式 */
+.post {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05); /* 輕微陰影 */
+    transition: transform 0.2s; /* 滑鼠滑過的小動畫 */
+}
+
+.post:hover {
+    transform: translateY(-5px); /* 輕微浮起感 */
+}
+
+/* 標題與連結顏色 */
+h1 a, h2 a {
+    color: #333;
+    text-decoration: none;
+}
+
+h2 a:hover {
+    color: #C25100;
+}
+
+body {
+    background-color: #f8f9fa; /* 淺灰色背景，讓白卡片更顯眼 */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
